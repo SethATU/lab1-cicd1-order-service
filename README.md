@@ -39,6 +39,5 @@ Each container has its own network namespace so localhost inside the Order conta
 **5. Why did the Catalog Product survive docker compose down and up -d? What would happen with an in-memory H2 database?**  
 H2 was configured to write its database file to /app/data which is mounted from the named volume catalog_data docker compose down removes the container and network but not named volumes so the new container mounted the same volume and found the existing data  
 
-![Catalog and Order Docker images](images/docker-images.png)
-
-Catalog Product retrieved after `docker compose down` and `docker compose up -d`: **ID: ___, name: ___**
+[Catalog and Order Docker images]
+<img width="1903" height="531" alt="image" src="https://github.com/user-attachments/assets/bdff7026-9c64-4d25-8d58-51b6dd5b14ed" />
